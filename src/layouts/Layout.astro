@@ -12,7 +12,7 @@ interface Props {
 const {
   title = 'Shris AI | Sovereign Enterprise Voice Platform',
   description = 'Autonomous enterprise AI voice workforce platform engineered by Thejands LLP. Full-duplex conversational voice agents for inbound support, outbound qualification, and business workflow automations.',
-  ogImage = '/og-image.svg'
+  ogImage = '/og-image.png'
 } = Astro.props;
 
 const isApp = Astro.url.pathname.startsWith('/app');
@@ -30,7 +30,7 @@ const jsonLd = {
       'name': 'Thejands LLP',
       'alternateName': 'Shris AI',
       'url': 'https://shris.ai',
-      'logo': 'https://shris.ai/favicon.svg',
+      'logo': 'https://shris.ai/brand/png/shris-symbol-512.png',
       'description': 'Pioneering sovereign voice intelligence and conversational AI workforce platforms in India.',
       'foundingDate': '2024',
       'address': {
@@ -90,9 +90,12 @@ const jsonLd = {
     <meta name="publisher" content="Thejands LLP" />
     <meta name="keywords" content="AI voice agents, sovereign voice platform, telephony AI, automated outbound calls, speech intelligence India, conversational AI workforce, real estate AI calling, BFSI voice bot" />
 
-    <!-- Favicon -->
+    <!-- Brand icons (docs/brand/generate_brand.py) -->
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#FAFBFF" />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />

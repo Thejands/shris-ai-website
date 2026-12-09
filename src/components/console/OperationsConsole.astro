@@ -1,11 +1,12 @@
 ---
+import ShrisSymbol from '../brand/ShrisSymbol.astro';
 const apiBase = import.meta.env.PUBLIC_VOICE_API_ENDPOINT ?? 'http://127.0.0.1:8787/v1';
 ---
 
 <section class="ops-shell" id="main-content" data-api-base={apiBase}>
   <aside class="ops-sidebar">
     <div class="sidebar-brand">
-      <span class="brand-mark" aria-hidden="true">((•))</span>
+      <ShrisSymbol size={28} title="" color="var(--console-accent)" />
       <div>
         <p class="brand-name">Shris AI</p>
         <p class="brand-sub">AI Voice Workforce Platform</p>
@@ -495,7 +496,6 @@ const apiBase = import.meta.env.PUBLIC_VOICE_API_ENDPOINT ?? 'http://127.0.0.1:8
     overflow-y: auto;
   }
   .sidebar-brand { display: flex; align-items: center; gap: 0.6rem; padding: 0.4rem 0.5rem 1.1rem; }
-  .brand-mark { font-family: var(--font-mono); color: var(--console-accent); font-size: 1.1rem; }
   .brand-name { margin: 0; font-weight: 700; font-size: 0.95rem; color: var(--console-ink); }
   .brand-sub { margin: 0; font-size: 0.7rem; color: var(--console-muted); }
 

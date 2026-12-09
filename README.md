@@ -1,6 +1,8 @@
+<p><img src="public/brand/svg/shris-lockup.svg" alt="Shris AI" height="40"></p>
+
 # Shris AI Website
 
-Astro marketing site, docs, and operations console for the Shris AI voice workforce platform (Thejands LLP). Visual/IA reference: https://shris-ai.vercel.app/
+Astro marketing site, docs, and operations console for the Shris AI voice workforce platform (Thejands LLP). Visual/IA reference: https://shris-ai.vercel.app/. Logo, colours and usage: [docs/brand/README.md](docs/brand/README.md).
 
 ## Run
 
